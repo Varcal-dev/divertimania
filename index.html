@@ -13,66 +13,132 @@
 </head>
 <body>
 <header class="top">
-  <a href="#inicio" class="marca"><img data-img="negocio.icono" alt=""><span data-t="negocio.nombre"></span></a>
+  <a href="#/" class="marca"><img data-img="negocio.icono" alt=""><span data-t="negocio.nombre"></span></a>
   <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
   <nav id="menu">
-    <a href="#servicios">Paquetes</a><a href="#ofrecemos">Servicios</a><a href="#nosotros">Nosotros</a><a href="#galeria" data-nav="galeria">Galería</a><a href="#preguntas">Preguntas</a>
-    <button class="btn rosa" data-abrir>Mi fiesta <b class="cuenta">0</b></button>
+    <a href="#/">Inicio</a><a href="#/catalogo">Catálogo</a><a href="#/servicios">Servicios</a><a href="#/equipo">Equipo</a><a href="#/galeria" data-nav="galeria">Galería</a><a href="#/fecha">Consulta tu fecha</a><a href="#/contacto">Contacto</a>
+    <a class="btn rosa" href="#/reservar">Mi fiesta <b class="cuenta">0</b></a>
   </nav>
 </header>
-<main id="inicio">
-  <section class="portada">
+
+<main>
+  <!-- data-v: vistas en las que aparece cada bloque -->
+  <section class="portada" data-v="inicio">
     <div>
       <p class="chip" data-t="portada.antetitulo"></p>
       <h1 data-t="portada.titulo"></h1>
       <p class="lead" data-t="portada.texto"></p>
-      <div class="acciones"><a class="btn amarillo" href="#servicios" data-t="portada.boton"></a><button class="btn borde" data-abrir>Pedir cotización</button></div>
+      <div class="acciones"><a class="btn amarillo" href="#/reservar" data-t="portada.boton"></a><a class="btn borde" href="#/catalogo">Ver catálogo</a></div>
     </div>
     <img class="portada-img" id="portada-img" alt="">
   </section>
-  <section id="temporada" class="temporada">
+
+  <section class="portada" data-v="fiesta">
+    <div>
+      <p class="chip" id="f-nombre"></p>
+      <h1 id="f-titulo"></h1>
+      <p class="lead" id="f-texto"></p>
+      <div class="acciones"><a class="btn amarillo" href="#/reservar" id="f-cotizar">Cotizar esta fiesta</a></div>
+    </div>
+    <img class="portada-img" id="f-img" alt="">
+  </section>
+
+  <section id="temporada" class="temporada" data-v="inicio">
     <img id="temporada-img" alt="" hidden>
     <div>
       <p class="chip" data-t="temporada.etiqueta"></p>
       <h2 data-t="temporada.titulo"></h2><p data-t="temporada.texto"></p>
-      <button class="btn amarillo" data-t="temporada.boton" data-abrir></button>
+      <a class="btn amarillo" href="#/fecha" data-t="temporada.boton"></a>
     </div>
   </section>
-  <section><h2 data-t="ocasiones.titulo"></h2><p class="sub" data-t="ocasiones.texto"></p><div class="ocasiones" id="ocasiones"></div></section>
-  <section id="servicios"><h2 data-t="servicios.titulo"></h2><p class="sub" data-t="servicios.texto"></p><div class="filtros" id="filtros"></div><div class="tarjetas" id="tarjetas"></div></section>
-  <section id="ofrecemos"><h2 data-t="ofrecemos.titulo"></h2><p class="sub" data-t="ofrecemos.texto"></p><div class="bloques" data-bloques="ofrecemos"></div></section>
-  <section id="empresas" class="suave"><h2 data-t="empresas.titulo"></h2><p class="sub" data-t="empresas.texto"></p><div class="bloques" data-bloques="empresas"></div></section>
-  <section id="galeria"><h2 data-t="galeria.titulo"></h2><p class="sub" data-t="galeria.texto"></p><div class="galeria" id="fotos"></div></section>
-  <section id="nosotros" class="suave"><h2 data-t="nosotros.titulo"></h2><p class="texto" data-t="nosotros.texto"></p><div class="bloques" data-bloques="nosotros"></div></section>
-  <section id="porque"><h2 data-t="porque.titulo"></h2><p class="sub" data-t="porque.texto"></p><div class="bloques" data-bloques="porque"></div></section>
-  <section><h2 data-t="pasos.titulo"></h2><ol class="pasos" id="pasos"></ol><p class="sub" data-t="pasos.pagos"></p></section>
-  <section id="recomendaciones"><h2 data-t="recomendaciones.titulo"></h2><p class="sub" data-t="recomendaciones.texto"></p><div class="bloques" data-bloques="recomendaciones"></div></section>
-  <section id="cobertura" class="oscura"><h2 data-t="cobertura.titulo"></h2><p class="sub" data-t="cobertura.texto"></p><ul class="lugares" id="lugares"></ul></section>
-  <section id="preguntas"><h2 data-t="preguntas.titulo"></h2><div id="faq"></div></section>
-  <section class="cierre"><h2 data-t="cierre.titulo"></h2><p data-t="cierre.texto"></p><button class="btn amarillo" data-t="cierre.boton" data-abrir></button></section>
-</main>
-<footer>
-  <img data-img="negocio.logo" alt="DivertiMania">
-  <p><span data-t="negocio.ciudad"></span><br><span data-t="negocio.horario"></span></p>
-  <p id="redes"></p>
-  <p><a href="admin.html">Acceso del equipo</a></p>
-</footer>
-<button class="flotante" data-abrir>Cotizar</button>
 
-<dialog id="cotizar">
-  <form id="form">
-    <div class="d-top"><h3>Mi fiesta</h3><button type="button" class="x" data-cerrar aria-label="Cerrar">×</button></div>
-    <ul id="elegidos"></ul>
-    <label>Tu nombre<input name="nombre" required autocomplete="name"></label>
-    <label>Tipo de evento<select name="evento" id="sel-evento"></select></label>
-    <div class="fila"><label>Fecha<input type="date" name="fecha" required></label><label>Invitados<input type="number" name="invitados" min="1" inputmode="numeric"></label></div>
-    <div class="fila"><label>Hora<input type="time" name="hora"></label><label>Cumpleañero y edad<input name="festejado" placeholder="Opcional"></label></div>
-    <label>Barrio o municipio<input name="lugar" required></label>
-    <p id="aviso" role="alert"></p>
-    <button class="btn verde">Enviar por WhatsApp</button>
-  </form>
-</dialog>
-<dialog id="visor"><button class="x" data-cerrar aria-label="Cerrar">×</button><img alt=""><p></p></dialog>
+  <section data-v="inicio"><h2 data-t="ocasiones.titulo"></h2><p class="sub" data-t="ocasiones.texto"></p><div class="ocasiones" data-ocasiones></div></section>
+
+  <section data-v="inicio" class="suave"><h2 data-t="destacados.titulo"></h2><p class="sub" data-t="destacados.texto"></p><div class="tarjetas" id="destacados"></div><p class="centro"><a class="btn borde" href="#/catalogo">Ver todo el catálogo</a></p></section>
+
+  <section data-v="fiesta"><h2>Recomendado para tu celebración</h2><div class="tarjetas" id="f-paquetes"></div><p class="centro"><a class="btn borde" href="#/catalogo">Ver todo el catálogo</a></p></section>
+
+  <section data-v="catalogo">
+    <h2 data-t="servicios.titulo"></h2><p class="sub" data-t="servicios.texto"></p>
+    <input type="search" id="buscar" placeholder="Buscar: neón, botarga, sonido…" aria-label="Buscar en el catálogo">
+    <div class="filtros" id="filtros"></div><div class="tarjetas" id="tarjetas"></div>
+  </section>
+
+  <section data-v="servicios"><h2 data-t="ofrecemos.titulo"></h2><p class="sub" data-t="ofrecemos.texto"></p><div class="bloques" data-bloques="ofrecemos"></div></section>
+  <section data-v="servicios" class="suave"><h2 data-t="empresas.titulo"></h2><p class="sub" data-t="empresas.texto"></p><div class="bloques" data-bloques="empresas"></div></section>
+
+  <section data-v="equipo"><h2 data-t="equipo.titulo"></h2><p class="sub" data-t="equipo.texto"></p><div class="equipo" id="personas"></div></section>
+  <section data-v="equipo" class="suave"><h2 data-t="nosotros.titulo"></h2><p class="texto" data-t="nosotros.texto"></p><div class="bloques" data-bloques="nosotros"></div></section>
+  <section data-v="equipo"><h2 data-t="porque.titulo"></h2><p class="sub" data-t="porque.texto"></p><div class="bloques" data-bloques="porque"></div></section>
+
+  <section class="banner" data-v="inicio">
+    <img id="frase-img" alt="" hidden>
+    <div><h2 data-t="frase.titulo"></h2><p data-t="frase.texto"></p></div>
+  </section>
+
+  <section data-v="inicio galeria fiesta" data-galeria><h2 data-t="galeria.titulo"></h2><p class="sub" data-t="galeria.texto"></p><div class="galeria" id="fotos"></div></section>
+
+  <section data-v="fecha" class="centro">
+    <h2 data-t="fecha.titulo"></h2><p class="sub" data-t="fecha.texto"></p>
+    <form id="form-fecha" class="caja">
+      <label>Fecha de la fiesta<input type="date" name="fecha" required></label>
+      <p class="aviso" role="alert"></p>
+      <button class="btn verde">Consultar por WhatsApp</button>
+    </form>
+    <p><a href="#/reservar">¿Ya la tienes clara? Aparta tu fecha</a></p>
+  </section>
+
+  <section data-v="reservar">
+    <h2 data-t="reserva.titulo"></h2><p class="sub" data-t="reserva.texto"></p>
+    <form id="form" class="caja">
+      <h3>Mi fiesta</h3>
+      <ul id="elegidos"></ul>
+      <p><a href="#/catalogo">+ Agregar del catálogo</a></p>
+      <label>Tu nombre<input name="nombre" required autocomplete="name"></label>
+      <label>¿Qué celebras?<select name="evento" id="sel-evento"></select></label>
+      <div class="fila"><label>Fecha<input type="date" name="fecha" required></label><label>Hora de inicio<input type="time" name="hora"></label></div>
+      <label>Barrio o municipio<input name="lugar" required></label>
+      <div class="fila">
+        <label>¿Dónde será?<select name="sitio"><option value="">Elige…</option><option>Casa</option><option>Salón de eventos</option><option>Conjunto residencial</option><option>Colegio o empresa</option><option>Al aire libre</option><option>Otro</option></select></label>
+        <label>Invitados<select name="invitados"><option value="">Elige…</option><option>Hasta 15</option><option>15 a 30</option><option>30 a 50</option><option>Más de 50</option></select></label>
+      </div>
+      <label>Cumpleañero y edad<input name="festejado" placeholder="Opcional"></label>
+      <label>Algo más que debamos saber<textarea name="notas" rows="3" placeholder="Opcional"></textarea></label>
+      <p class="aviso" role="alert"></p>
+      <button class="btn verde">Enviar por WhatsApp</button>
+      <p class="nota" data-t="reserva.nota"></p>
+    </form>
+  </section>
+
+  <section data-v="inicio fiesta reservar"><h2 data-t="pasos.titulo"></h2><ol class="pasos" id="pasos"></ol><p class="sub" data-t="pasos.pagos"></p></section>
+
+  <section data-v="contacto" class="centro">
+    <h2 data-t="cierre.titulo"></h2><p class="sub" data-t="cierre.texto"></p>
+    <div class="bloques" id="contactos"></div>
+    <p><a class="btn amarillo" href="#/reservar" data-t="cierre.boton"></a></p>
+  </section>
+
+  <section id="cobertura" class="oscura" data-v="inicio contacto"><h2 data-t="cobertura.titulo"></h2><p class="sub" data-t="cobertura.texto"></p><ul class="lugares" id="lugares"></ul></section>
+
+  <section data-v="preguntas fiesta contacto"><h2 data-t="preguntas.titulo"></h2><div id="faq"></div></section>
+  <section data-v="preguntas"><h2 data-t="recomendaciones.titulo"></h2><p class="sub" data-t="recomendaciones.texto"></p><div class="bloques" data-bloques="recomendaciones"></div></section>
+
+  <section data-v="fiesta" class="suave"><h2>Otras celebraciones</h2><div class="ocasiones" data-ocasiones></div></section>
+
+  <section class="cierre" data-v="inicio catalogo servicios equipo galeria fiesta preguntas"><h2 data-t="cierre.titulo"></h2><p data-t="cierre.texto"></p><a class="btn amarillo" href="#/reservar" data-t="cierre.boton"></a></section>
+</main>
+
+<footer>
+  <div class="columnas">
+    <div><img data-img="negocio.logo" alt="DivertiMania"><p><span data-t="negocio.ciudad"></span><br><span data-t="negocio.horario"></span></p></div>
+    <div><h3>Navegación</h3><a href="#/catalogo">Catálogo</a><a href="#/servicios">Servicios</a><a href="#/equipo">Equipo</a><a href="#/preguntas">Preguntas frecuentes</a><a href="#/reservar">Apartar mi fecha</a></div>
+    <div><h3>Celebraciones</h3><div id="pie-ocasiones"></div></div>
+    <div><h3>Contacto</h3><div id="redes"></div></div>
+  </div>
+  <p>© <span id="anio"></span> DivertiMania · <a href="admin.html">Acceso del equipo</a></p>
+</footer>
+<a class="flotante" href="#/reservar">Cotizar</a>
+<dialog id="visor"><button class="x" aria-label="Cerrar">×</button><img alt=""><p></p></dialog>
 
 <script src="js/config.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>

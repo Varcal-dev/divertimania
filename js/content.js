@@ -30,36 +30,54 @@ window.DM_DEFAULTS = {
   },
   "ocasiones": {
     "titulo": "Ocasiones que celebramos",
-    "texto": "Elige la ocasión y armamos la fiesta.",
+    "texto": "Elige la ocasión y te mostramos lo que mejor funciona.",
     "lista": [
       {
         "nombre": "Cumpleaños y fiestas temáticas",
-        "imagen": ""
+        "imagen": "",
+        "titulo": "Cumpleaños que se disfrutan de principio a fin",
+        "texto": "Los niños juegan, participan y se divierten mientras los adultos disfrutan sin preocupaciones.",
+        "paquetes": "Recreación básica\nRecreación + sonido y luces\nFiesta neón con DJ\nFiesta neón sin DJ\nShow de botargas\nCañón de espuma"
       },
       {
         "nombre": "Comuniones, bautizos y baby showers",
-        "imagen": ""
+        "imagen": "",
+        "titulo": "Celebraciones especiales en familia",
+        "texto": "Recreadores profesionales, juegos dirigidos, concursos y premios para los invitados.",
+        "paquetes": "Recreación básica\nRecreación + sonido y luces\nShow de botargas"
       },
       {
         "nombre": "Grados y clausuras",
-        "imagen": ""
+        "imagen": "",
+        "titulo": "Cierra el año con una fiesta",
+        "texto": "Juegos grupales y sonido profesional para colegios e instituciones.",
+        "paquetes": "Recreación masiva\nRecreación masiva con sonido\nAlquiler de sonido"
       },
       {
         "nombre": "Halloween, Navidad y Día del Niño",
-        "imagen": ""
+        "imagen": "",
+        "titulo": "Fechas especiales para toda la comunidad",
+        "texto": "Celebraciones en conjuntos residenciales, barrios y comunidades.",
+        "paquetes": "Recreación masiva\nRecreación masiva con sonido\nShow de botargas\nCañón de espuma"
       },
       {
         "nombre": "Fiestas empresariales",
-        "imagen": ""
+        "imagen": "",
+        "titulo": "Integraciones que unen al equipo",
+        "texto": "Juegos de integración, dinámicas grupales y competencias por equipos, con cotización formal.",
+        "paquetes": "Recreación masiva\nRecreación masiva con sonido\nAlquiler de sonido"
       },
       {
         "nombre": "Inauguraciones y activaciones de marca",
-        "imagen": ""
+        "imagen": "",
+        "titulo": "Que tu marca se haga notar",
+        "texto": "Botargas y sonido para inauguraciones, lanzamientos y campañas.",
+        "paquetes": "Show de botargas\nAlquiler de sonido"
       }
     ]
   },
   "servicios": {
-    "titulo": "Paquetes y adicionales",
+    "titulo": "Catálogo",
     "texto": "Los paquetes infantiles duran 3 horas. Precios para eventos en Florencia; en otros municipios se suma el desplazamiento.",
     "lista": [
       {
@@ -69,7 +87,8 @@ window.DM_DEFAULTS = {
         "duracion": "3 horas",
         "precio": "$160.000",
         "opciones": "",
-        "imagen": "img/paquetes/recreacion-basica.jpg"
+        "imagen": "img/paquetes/recreacion-basica.jpg",
+        "destacado": "si"
       },
       {
         "nombre": "Recreación + sonido y luces",
@@ -78,7 +97,8 @@ window.DM_DEFAULTS = {
         "duracion": "3 horas",
         "precio": "$210.000",
         "opciones": "",
-        "imagen": "img/paquetes/recreacion-sonido-luces.jpg"
+        "imagen": "img/paquetes/recreacion-sonido-luces.jpg",
+        "destacado": "si"
       },
       {
         "nombre": "Fiesta neón con DJ",
@@ -87,7 +107,8 @@ window.DM_DEFAULTS = {
         "duracion": "3 horas",
         "precio": "$360.000",
         "opciones": "",
-        "imagen": "img/paquetes/fiesta-neon-dj.jpg"
+        "imagen": "img/paquetes/fiesta-neon-dj.jpg",
+        "destacado": "si"
       },
       {
         "nombre": "Fiesta neón sin DJ",
@@ -96,7 +117,8 @@ window.DM_DEFAULTS = {
         "duracion": "3 horas",
         "precio": "$260.000",
         "opciones": "",
-        "imagen": "img/paquetes/fiesta-neon-sin-dj.jpg"
+        "imagen": "img/paquetes/fiesta-neon-sin-dj.jpg",
+        "destacado": "no"
       },
       {
         "nombre": "Show de botargas",
@@ -105,7 +127,8 @@ window.DM_DEFAULTS = {
         "duracion": "",
         "precio": "$150.000 por botarga",
         "opciones": "Mario Bros\nMickey Mouse\nPaw Patrol\nSky\nPayasito\nSpider-Man\nLa Vaca Lola\nLa Abejita",
-        "imagen": ""
+        "imagen": "",
+        "destacado": "si"
       },
       {
         "nombre": "Cañón de espuma",
@@ -114,7 +137,8 @@ window.DM_DEFAULTS = {
         "duracion": "",
         "precio": "$300.000",
         "opciones": "",
-        "imagen": ""
+        "imagen": "",
+        "destacado": "no"
       },
       {
         "nombre": "Recreación masiva",
@@ -123,7 +147,8 @@ window.DM_DEFAULTS = {
         "duracion": "",
         "precio": "",
         "opciones": "",
-        "imagen": "img/paquetes/recreacion-masiva.jpg"
+        "imagen": "img/paquetes/recreacion-masiva.jpg",
+        "destacado": "no"
       },
       {
         "nombre": "Recreación masiva con sonido",
@@ -132,7 +157,8 @@ window.DM_DEFAULTS = {
         "duracion": "",
         "precio": "",
         "opciones": "",
-        "imagen": "img/paquetes/recreacion-masiva-sonido.jpg"
+        "imagen": "img/paquetes/recreacion-masiva-sonido.jpg",
+        "destacado": "no"
       },
       {
         "nombre": "Alquiler de sonido",
@@ -141,7 +167,8 @@ window.DM_DEFAULTS = {
         "duracion": "",
         "precio": "",
         "opciones": "",
-        "imagen": "img/paquetes/alquiler-sonido.jpg"
+        "imagen": "img/paquetes/alquiler-sonido.jpg",
+        "destacado": "no"
       }
     ]
   },
@@ -233,10 +260,6 @@ window.DM_DEFAULTS = {
       {
         "titulo": "Nuestros valores",
         "texto": "Alegría: contagiamos energía positiva en cada evento.\nResponsabilidad: cumplimos horarios, acuerdos y promesas.\nSeguridad: cuidamos a cada participante, especialmente a los niños.\nCreatividad: innovamos para que ningún evento sea igual a otro.\nRespeto: tratamos a cada persona con calidez y profesionalismo."
-      },
-      {
-        "titulo": "Nuestro equipo",
-        "texto": "DivertiMania está liderada por su fundador junto a Felipe Restrepo, y cuenta con un grupo de recreadores de apoyo que se suma según el tamaño de cada evento."
       },
       {
         "titulo": "Con quiénes hemos trabajado",
@@ -405,5 +428,34 @@ window.DM_DEFAULTS = {
     "titulo": "¿Tienes un evento en mente?",
     "texto": "Cuéntanos la fecha, el lugar y el tipo de celebración, y te enviamos una cotización sin compromiso.",
     "boton": "¡Escríbenos y armemos tu evento!"
+  },
+  "destacados": {
+    "titulo": "Para prender la fiesta",
+    "texto": "Algunas de nuestras opciones para celebraciones infantiles."
+  },
+  "frase": {
+    "titulo": "¡Que tu evento sea el que todos recuerden!",
+    "texto": "Tú pones la fecha, nosotros la diversión.",
+    "imagen": ""
+  },
+  "equipo": {
+    "titulo": "Nuestro equipo",
+    "texto": "Detrás de cada sonrisa hay un equipo comprometido. Un grupo de recreadores de apoyo se suma según el tamaño de cada evento.",
+    "lista": [
+      {
+        "nombre": "Felipe Restrepo",
+        "cargo": "Lidera DivertiMania junto al fundador",
+        "imagen": ""
+      }
+    ]
+  },
+  "fecha": {
+    "titulo": "¿Está libre tu fecha?",
+    "texto": "Elige el día y te confirmamos por WhatsApp."
+  },
+  "reserva": {
+    "titulo": "Aparta tu fecha",
+    "texto": "Cuéntanos de tu evento y te enviamos la cotización.",
+    "nota": "Enviar la solicitud no cobra nada. La fecha queda separada con el anticipo del 50%."
   }
 };

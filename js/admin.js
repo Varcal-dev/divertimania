@@ -13,18 +13,23 @@
     ["negocio", "Datos del negocio", [N, ["whatsapp","WhatsApp","text","Ej: 310 123 4567"], ["instagram","Usuario de Instagram"], ["facebook","Enlace de Facebook","text","Debe empezar por https://"], ["tiktok","Usuario de TikTok"], ["correo","Correo"], ["ciudad","Ciudad"], ["horario","Horario o eslogan del pie"], ["saludo","Mensaje inicial de WhatsApp","largo"], ["logo","Logo completo","imagen"], ["icono","Logo pequeño","imagen"]]],
     ["portada", "Portada", [["antetitulo","Frase corta superior"], T, X, ["boton","Texto del botón"], IMG]],
     ["temporada", "Promoción de temporada", [["mostrar","Mostrar en la página","sino"], ["etiqueta","Etiqueta"], T, X, ["boton","Texto del botón"], IMG]],
-    ["ocasiones", "Ocasiones", [T, X], "Ocasión", [N, IMG]],
-    ["servicios", "Paquetes y adicionales", [T, X], "Servicio", [N, ["categoria","Categoría","text","Los servicios con la misma categoría se agrupan"], ["descripcion","Descripción","largo"], ["duracion","Duración"], ["opciones","Opciones para elegir","largo","Una por línea (ej. personajes de botarga)"], ["precio","Precio (opcional)","text","Si lo dejas vacío no se muestra"], IMG]],
+    ["ocasiones", "Ocasiones (cada una tiene su página)", [T, X], "Ocasión", [N, ["titulo","Título de la página"], X, IMG, ["paquetes","Paquetes recomendados","largo","Un nombre por línea, igual que en el catálogo. Vacío = todos"]]],
+    ["destacados", "Destacados del inicio", [T, X]],
+    ["servicios", "Catálogo: paquetes y adicionales", [T, X], "Servicio", [N, ["categoria","Categoría","text","Los servicios con la misma categoría se agrupan"], ["descripcion","Descripción","largo"], ["duracion","Duración"], ["opciones","Opciones para elegir","largo","Una por línea (ej. personajes de botarga)"], ["destacado","Mostrar en el inicio","sino"], ["precio","Precio (opcional)","text","Si lo dejas vacío no se muestra"], IMG]],
     ["ofrecemos", "Nuestros servicios", [T, X], "Servicio", [T, X]],
     ["empresas", "Empresas e instituciones", [T, X], "Tipo de evento", [T, X]],
     ["galeria", "Galería", [T, X], "Foto", [IMG, ["descripcion","Descripción corta"]]],
+    ["equipo", "Equipo", [T, X], "Persona", [N, ["cargo","Cargo"], IMG]],
+    ["frase", "Frase destacada del inicio", [T, X, IMG]],
     ["nosotros", "Quiénes somos", [T, X], "Bloque", [T, X]],
     ["porque", "Por qué elegirnos", [T, X], "Motivo", [T, X]],
     ["pasos", "Cómo reservar", [T, ["pagos","Medios de pago","text","Ej: Nequi, Bancolombia, efectivo"]], "Paso", [T, X]],
     ["recomendaciones", "Recomendaciones", [T, X], "Recomendación", [T, X]],
     ["cobertura", "Cobertura", [T, X], "Lugar", [N]],
     ["preguntas", "Preguntas frecuentes", [T], "Pregunta", [["pregunta","Pregunta"], ["respuesta","Respuesta","largo"]]],
-    ["cierre", "Cierre de la página", [T, X, ["boton","Texto del botón"]]]
+    ["fecha", "Página: Consulta tu fecha", [T, X]],
+    ["reserva", "Página: Aparta tu fecha", [T, X, ["nota","Nota bajo el botón","largo"]]],
+    ["cierre", "Cierre y contacto", [T, X, ["boton","Texto del botón"]]]
   ];
 
   function estado(msg, error) { $("#estado").textContent = msg; $("#estado").className = error ? "error" : ""; }
