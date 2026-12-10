@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DivertiMania | Eventos y animación en Florencia, Caquetá</title>
-<meta name="description" content="Recreación, fiestas neón y alquiler de sonido en Florencia, Caquetá. Cotiza por WhatsApp.">
-<meta property="og:title" content="DivertiMania | Eventos que crean recuerdos">
+<title>DivertiMania | Eventos y recreación en Florencia, Caquetá</title>
+<meta name="description" content="Recreación, fiestas neón, botargas, cañón de espuma y sonido en Florencia y todo el Caquetá. Cotiza por WhatsApp.">
+<meta property="og:title" content="DivertiMania | Creamos momentos inolvidables">
 <meta property="og:description" content="Arma tu fiesta y cotiza por WhatsApp. Florencia, Caquetá.">
 <link rel="icon" href="img/logo-icono.png">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
@@ -16,7 +16,7 @@
   <a href="#inicio" class="marca"><img data-img="negocio.icono" alt=""><span data-t="negocio.nombre"></span></a>
   <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
   <nav id="menu">
-    <a href="#servicios">Paquetes</a><a href="#galeria" data-nav="galeria">Galería</a><a href="#cobertura">Cobertura</a><a href="#preguntas">Preguntas</a>
+    <a href="#servicios">Paquetes</a><a href="#ofrecemos">Servicios</a><a href="#nosotros">Nosotros</a><a href="#galeria" data-nav="galeria">Galería</a><a href="#preguntas">Preguntas</a>
     <button class="btn rosa" data-abrir>Mi fiesta <b class="cuenta">0</b></button>
   </nav>
 </header>
@@ -40,8 +40,13 @@
   </section>
   <section><h2 data-t="ocasiones.titulo"></h2><p class="sub" data-t="ocasiones.texto"></p><div class="ocasiones" id="ocasiones"></div></section>
   <section id="servicios"><h2 data-t="servicios.titulo"></h2><p class="sub" data-t="servicios.texto"></p><div class="filtros" id="filtros"></div><div class="tarjetas" id="tarjetas"></div></section>
+  <section id="ofrecemos"><h2 data-t="ofrecemos.titulo"></h2><p class="sub" data-t="ofrecemos.texto"></p><div class="bloques" data-bloques="ofrecemos"></div></section>
+  <section id="empresas" class="suave"><h2 data-t="empresas.titulo"></h2><p class="sub" data-t="empresas.texto"></p><div class="bloques" data-bloques="empresas"></div></section>
   <section id="galeria"><h2 data-t="galeria.titulo"></h2><p class="sub" data-t="galeria.texto"></p><div class="galeria" id="fotos"></div></section>
+  <section id="nosotros" class="suave"><h2 data-t="nosotros.titulo"></h2><p class="texto" data-t="nosotros.texto"></p><div class="bloques" data-bloques="nosotros"></div></section>
+  <section id="porque"><h2 data-t="porque.titulo"></h2><p class="sub" data-t="porque.texto"></p><div class="bloques" data-bloques="porque"></div></section>
   <section><h2 data-t="pasos.titulo"></h2><ol class="pasos" id="pasos"></ol><p class="sub" data-t="pasos.pagos"></p></section>
+  <section id="recomendaciones"><h2 data-t="recomendaciones.titulo"></h2><p class="sub" data-t="recomendaciones.texto"></p><div class="bloques" data-bloques="recomendaciones"></div></section>
   <section id="cobertura" class="oscura"><h2 data-t="cobertura.titulo"></h2><p class="sub" data-t="cobertura.texto"></p><ul class="lugares" id="lugares"></ul></section>
   <section id="preguntas"><h2 data-t="preguntas.titulo"></h2><div id="faq"></div></section>
   <section class="cierre"><h2 data-t="cierre.titulo"></h2><p data-t="cierre.texto"></p><button class="btn amarillo" data-t="cierre.boton" data-abrir></button></section>
@@ -61,6 +66,7 @@
     <label>Tu nombre<input name="nombre" required autocomplete="name"></label>
     <label>Tipo de evento<select name="evento" id="sel-evento"></select></label>
     <div class="fila"><label>Fecha<input type="date" name="fecha" required></label><label>Invitados<input type="number" name="invitados" min="1" inputmode="numeric"></label></div>
+    <div class="fila"><label>Hora<input type="time" name="hora"></label><label>Cumpleañero y edad<input name="festejado" placeholder="Opcional"></label></div>
     <label>Barrio o municipio<input name="lugar" required></label>
     <p id="aviso" role="alert"></p>
     <button class="btn verde">Enviar por WhatsApp</button>
