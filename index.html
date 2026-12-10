@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DivertiMania | Eventos y animación en Florencia, Caquetá</title>
+<meta name="description" content="Recreación, fiestas neón y alquiler de sonido en Florencia, Caquetá. Cotiza por WhatsApp.">
+<meta property="og:title" content="DivertiMania | Eventos que crean recuerdos">
+<meta property="og:description" content="Arma tu fiesta y cotiza por WhatsApp. Florencia, Caquetá.">
+<link rel="icon" href="img/logo-icono.png">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top">
+  <a href="#inicio" class="marca"><img data-img="negocio.icono" alt=""><span data-t="negocio.nombre"></span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav id="menu">
+    <a href="#servicios">Paquetes</a><a href="#galeria" data-nav="galeria">Galería</a><a href="#cobertura">Cobertura</a><a href="#preguntas">Preguntas</a>
+    <button class="btn rosa" data-abrir>Mi fiesta <b class="cuenta">0</b></button>
+  </nav>
+</header>
+<main id="inicio">
+  <section class="portada">
+    <div>
+      <p class="chip" data-t="portada.antetitulo"></p>
+      <h1 data-t="portada.titulo"></h1>
+      <p class="lead" data-t="portada.texto"></p>
+      <div class="acciones"><a class="btn amarillo" href="#servicios" data-t="portada.boton"></a><button class="btn borde" data-abrir>Pedir cotización</button></div>
+    </div>
+    <img class="portada-img" id="portada-img" alt="">
+  </section>
+  <section id="temporada" class="temporada">
+    <img id="temporada-img" alt="" hidden>
+    <div>
+      <p class="chip" data-t="temporada.etiqueta"></p>
+      <h2 data-t="temporada.titulo"></h2><p data-t="temporada.texto"></p>
+      <button class="btn amarillo" data-t="temporada.boton" data-abrir></button>
+    </div>
+  </section>
+  <section><h2 data-t="ocasiones.titulo"></h2><p class="sub" data-t="ocasiones.texto"></p><div class="ocasiones" id="ocasiones"></div></section>
+  <section id="servicios"><h2 data-t="servicios.titulo"></h2><p class="sub" data-t="servicios.texto"></p><div class="filtros" id="filtros"></div><div class="tarjetas" id="tarjetas"></div></section>
+  <section id="galeria"><h2 data-t="galeria.titulo"></h2><p class="sub" data-t="galeria.texto"></p><div class="galeria" id="fotos"></div></section>
+  <section><h2 data-t="pasos.titulo"></h2><ol class="pasos" id="pasos"></ol><p class="sub" data-t="pasos.pagos"></p></section>
+  <section id="cobertura" class="oscura"><h2 data-t="cobertura.titulo"></h2><p class="sub" data-t="cobertura.texto"></p><ul class="lugares" id="lugares"></ul></section>
+  <section id="preguntas"><h2 data-t="preguntas.titulo"></h2><div id="faq"></div></section>
+  <section class="cierre"><h2 data-t="cierre.titulo"></h2><p data-t="cierre.texto"></p><button class="btn amarillo" data-t="cierre.boton" data-abrir></button></section>
+</main>
+<footer>
+  <img data-img="negocio.logo" alt="DivertiMania">
+  <p><span data-t="negocio.ciudad"></span><br><span data-t="negocio.horario"></span></p>
+  <p id="redes"></p>
+  <p><a href="admin.html">Acceso del equipo</a></p>
+</footer>
+<button class="flotante" data-abrir>Cotizar</button>
+
+<dialog id="cotizar">
+  <form id="form">
+    <div class="d-top"><h3>Mi fiesta</h3><button type="button" class="x" data-cerrar aria-label="Cerrar">×</button></div>
+    <ul id="elegidos"></ul>
+    <label>Tu nombre<input name="nombre" required autocomplete="name"></label>
+    <label>Tipo de evento<select name="evento" id="sel-evento"></select></label>
+    <div class="fila"><label>Fecha<input type="date" name="fecha" required></label><label>Invitados<input type="number" name="invitados" min="1" inputmode="numeric"></label></div>
+    <label>Barrio o municipio<input name="lugar" required></label>
+    <p id="aviso" role="alert"></p>
+    <button class="btn verde">Enviar por WhatsApp</button>
+  </form>
+</dialog>
+<dialog id="visor"><button class="x" data-cerrar aria-label="Cerrar">×</button><img alt=""><p></p></dialog>
+
+<script src="js/config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/content.js"></script>
+<script src="js/store.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

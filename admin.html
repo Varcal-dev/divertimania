@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Panel DivertiMania</title>
+<link rel="icon" href="img/logo-icono.png">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<form id="login" hidden>
+  <img src="img/logo-icono.png" alt="">
+  <h1>Panel DivertiMania</h1>
+  <label>Correo<input type="email" name="correo" required autocomplete="username"></label>
+  <label>Contraseña<input type="password" name="clave" required autocomplete="current-password"></label>
+  <button class="principal">Entrar</button>
+  <p id="login-error" role="alert"></p>
+</form>
+<div id="panel" hidden>
+  <header>
+    <b>Panel DivertiMania</b>
+    <span id="estado" role="status"></span>
+    <a href="index.html" target="_blank">Ver página</a>
+    <button id="salir" hidden>Salir</button>
+    <button id="guardar" class="principal">Guardar cambios</button>
+  </header>
+  <p id="demo" hidden>Modo de prueba: lo que guardes solo se ve en este navegador. Para publicar, conecta Supabase (ver LEEME).</p>
+  <main id="editor"></main>
+</div>
+<p id="cargando">Cargando…</p>
+<script src="js/config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/content.js"></script>
+<script src="js/store.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
